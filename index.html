@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="郭尚諺，具 10 年以上後端開發經驗，專長為商用系統維護、SQL 效能調校與系統整合。查看工作成果、AI 協作方式與八個作品。">
+  <meta name="description" content="郭尚諺，具 10 年以上後端開發經驗，專長為商用系統維護、SQL 效能調校與系統整合。查看工作成果、AI 協作方式與九個作品。">
   <title>郭尚諺｜後端工程師</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css?v=12">
@@ -214,7 +214,7 @@
         <p class="credential-note">正式環境憑證和部署權限由團隊保管。</p>
         <aside class="method-example" aria-labelledby="example-title">
           <h3 id="example-title">以門禁系統為例</h3>
-          <p>最初只有概要需求。我先用自己的經驗推演流程，和 AI 比較做法，再把需要業務決策的問題整理給 PM 或業務。規則確認後才寫成規格並拆任務。開發中遇到新情境，也先補清楚規則再繼續。下面的八個作品展示這套流程在不同技術棧的實作結果。</p>
+          <p>最初只有概要需求。我先用自己的經驗推演流程，和 AI 比較做法，再把需要業務決策的問題整理給 PM 或業務。規則確認後才寫成規格並拆任務。開發中遇到新情境，也先補清楚規則再繼續。下面的九個作品展示這套流程在不同技術棧的實作結果。</p>
         </aside>
           </div>
         </details>
@@ -223,7 +223,7 @@
 
     <section class="projects wrap" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
-        <h2 id="projects-title">八個作品，多種技術棧</h2>
+        <h2 id="projects-title">九個作品，多種技術棧</h2>
         <p>各專案都有 GitHub 原始碼和本機啟動說明。展開作品可查看畫面預覽。</p>
       </div>
       <ul class="project-grid">
@@ -287,11 +287,24 @@
             </div>
           </details>
         </li>
+        <li class="project-card panel" id="enterprise-ai-assistant">
+          <details name="project-preview">
+            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-shield"></use></svg><span class="project-name">企業 AI 助理</span><span class="stack">依角色查詢企業規章 · .NET / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+            <div class="project-detail-body">
+              <p class="project-description">員工可查出差、資安等共用規章。主管與管理員還可查主管限定的人事規定。後端先確認可讀範圍，再檢索文件交給 Gemini 作答。</p>
+              <p class="project-description">同問「主管人事例會多久舉行一次？」主管可看到「每月一次」及原文引用，員工會收到資料不足的回覆。</p>
+              <div class="project-actions">
+                <a class="project-action" href="https://github.com/a9088391/enterprise-ai-assistant" aria-label="企業 AI 助理的 GitHub 原始碼與啟動說明" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 720"><img src="assets/enterprise-ai-knowledge-workbench.jpg" width="1280" height="720" loading="lazy" alt="企業知識問答畫面，員工查詢國內出差住宿費，回答附《出差管理辦法》的參考來源"><button class="project-image-trigger" type="button" popovertarget="image-preview-enterprise-ai" aria-label="放大檢視：企業 AI 助理"><span>點擊放大</span></button></div></figure>
+            </div>
+          </details>
+        </li>
         <li class="project-card panel">
           <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-chat"></use></svg><span class="project-name">AI 客服工單</span><span class="stack">Python / FastAPI / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-chat"></use></svg><span class="project-name">AI 客服工單</span><span class="stack">臺灣維基百科問答與工單 · Python / FastAPI / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
             <div class="project-detail-body">
-              <p class="project-description">以知識庫回答問題，將回答與引用來源保存在工單。完整問答需 Gemini API Key。</p>
+              <p class="project-description">以臺灣維基百科回答問題並支援追問。使用者可將回答與引用存成工單，由客服接手處理。完整問答需 Gemini API Key。</p>
               <div class="project-actions">
                 <a class="project-action" href="https://github.com/a9088391/ai-support" aria-label="AI 客服工單的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
               </div>
@@ -355,6 +368,10 @@
   <dialog class="project-image-popover" popover="auto" id="image-preview-reconciliation" aria-labelledby="image-preview-reconciliation-title">
     <div class="project-image-popover-heading"><h2 id="image-preview-reconciliation-title">餐飲門市對帳</h2><button class="project-image-close" type="button" popovertarget="image-preview-reconciliation" popovertargetaction="hide">關閉</button></div>
     <img src="assets/reconciliation-workbench.png" width="1280" height="1403" loading="lazy" alt="餐飲對帳工作台，顯示對帳結果、差額來源與異常查核紀錄">
+  </dialog>
+  <dialog class="project-image-popover" popover="auto" id="image-preview-enterprise-ai" aria-labelledby="image-preview-enterprise-ai-title">
+    <div class="project-image-popover-heading"><h2 id="image-preview-enterprise-ai-title">企業 AI 助理</h2><button class="project-image-close" type="button" popovertarget="image-preview-enterprise-ai" popovertargetaction="hide">關閉</button></div>
+    <img src="assets/enterprise-ai-knowledge-workbench.jpg" width="1280" height="720" loading="lazy" alt="企業知識問答畫面，員工查詢國內出差住宿費，回答附《出差管理辦法》的參考來源">
   </dialog>
   <dialog class="project-image-popover" popover="auto" id="image-preview-support" aria-labelledby="image-preview-support-title">
     <div class="project-image-popover-heading"><h2 id="image-preview-support-title">AI 客服工單</h2><button class="project-image-close" type="button" popovertarget="image-preview-support" popovertargetaction="hide">關閉</button></div>
