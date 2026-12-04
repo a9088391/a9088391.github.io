@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="郭尚諺，具 10 年以上後端開發經驗，專長為商用系統維護、SQL 效能調校與系統整合。查看工作成果、AI 協作方式與九個作品。">
+  <meta name="description" content="郭尚諺，具 10 年以上後端開發經驗，專長為商用系統維護、SQL 效能調校與系統整合。查看工作成果、AI 協作方式與依企業營運情境編排的作品。">
   <title>郭尚諺｜後端工程師</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs>
@@ -214,7 +214,7 @@
         <p class="credential-note">正式環境憑證和部署權限由團隊保管。</p>
         <aside class="method-example" aria-labelledby="example-title">
           <h3 id="example-title">以門禁系統為例</h3>
-          <p>最初只有概要需求。我先用自己的經驗推演流程，和 AI 比較做法，再把需要業務決策的問題整理給 PM 或業務。規則確認後才寫成規格並拆任務。開發中遇到新情境，也先補清楚規則再繼續。下面的九個作品展示這套流程在不同技術棧的實作結果。</p>
+          <p>最初只有概要需求。我先用自己的經驗推演流程，和 AI 比較做法，再把需要業務決策的問題整理給 PM 或業務。規則確認後才寫成規格並拆任務。開發中遇到新情境，也先補清楚規則再繼續。下方作品展示這套流程在不同營運情境的實作結果。</p>
         </aside>
           </div>
         </details>
@@ -223,125 +223,205 @@
 
     <section class="projects wrap" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
-        <h2 id="projects-title">九個作品，多種技術棧</h2>
-        <p>各專案都有 GitHub 原始碼和本機啟動說明。展開作品可查看畫面預覽。</p>
+        <h2 id="projects-title">多據點企業的營運系統</h2>
+        <p>以總部、門市與設備場域為情境。各專案可獨立啟動，展開可查看功能與 GitHub。</p>
       </div>
-      <ul class="project-grid">
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-document"></use></svg><span class="project-name">請購簽核</span><span class="stack">C# / .NET / React</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">追蹤請購單從送審、主管核准到財務核准的流程與歷程。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/procurement-approval" aria-label="請購簽核的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <nav class="project-nav" aria-label="作品分類">
+        <a href="#retail-operations">零售交易與財務</a>
+        <a href="#company-operations">企業內控與場域管理</a>
+        <a href="#enterprise-ai">企業 AI 與客服</a>
+        <a href="#device-data">設備監控與資料分析</a>
+        <a href="#engineering-cases">工程案例</a>
+      </nav>
+
+      <section class="project-group" id="retail-operations" aria-labelledby="retail-operations-title">
+        <div class="project-group-heading">
+          <h3 id="retail-operations-title">零售交易與財務</h3>
+          <p>從多品牌會員經營、門市下單與模擬付款，到總部對帳與差額查核。</p>
+        </div>
+        <ul class="project-grid">
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg><span class="project-name">多品牌會員</span><span class="stack">Node.js / NestJS / React</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">分開管理各品牌的點數，展示兌換時的扣點、流水與優惠券發放。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/membership-rewards" aria-label="多品牌會員的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1536 / 1024"><img src="assets/member-points.png" width="1536" height="1024" loading="lazy" alt="會員查看不同品牌的點數餘額與點數流水"><button class="project-image-trigger" type="button" popovertarget="image-preview-members" aria-label="放大檢視：多品牌會員"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 900"><img src="assets/approval-detail.jpg" width="1280" height="900" loading="lazy" alt="請購單明細，顯示送審、主管核准與財務核准的操作歷程"><button class="project-image-trigger" type="button" popovertarget="image-preview-approval" aria-label="放大檢視：請購簽核"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-box"></use></svg><span class="project-name">門市訂單</span><span class="stack">PHP / Laravel / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">整合訂單、庫存保留與模擬付款，可查看付款通知重送時的處理結果。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/store-ordering" aria-label="門市訂單的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-box"></use></svg><span class="project-name">門市訂單</span><span class="stack">PHP / Laravel / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">整合訂單、庫存保留與模擬付款，可查看付款通知重送時的處理結果。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/store-ordering" aria-label="門市訂單的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 900"><img src="assets/order-detail.jpg" width="1280" height="900" loading="lazy" alt="門市訂單明細，顯示已付款狀態及庫存保留、扣除與釋放紀錄"><button class="project-image-trigger" type="button" popovertarget="image-preview-orders" aria-label="放大檢視：門市訂單"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 900"><img src="assets/order-detail.jpg" width="1280" height="900" loading="lazy" alt="門市訂單明細，顯示已付款狀態及庫存保留、扣除與釋放紀錄"><button class="project-image-trigger" type="button" popovertarget="image-preview-orders" aria-label="放大檢視：門市訂單"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg><span class="project-name">多品牌會員</span><span class="stack">Node.js / NestJS / React</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">分開管理各品牌的點數，展示兌換時的扣點、流水與優惠券發放。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/membership-rewards" aria-label="多品牌會員的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-receipt"></use></svg><span class="project-name">餐飲門市對帳</span><span class="stack">Ruby on Rails / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">成對匯入營業與收款 CSV，比對差額、追查來源並保留異常處理紀錄。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/restaurant-reconciliation" aria-label="餐飲門市對帳的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 1403"><img src="assets/reconciliation-workbench.png" width="1280" height="1403" loading="lazy" alt="餐飲對帳工作台，顯示對帳結果、差額來源與異常查核紀錄"><button class="project-image-trigger" type="button" popovertarget="image-preview-reconciliation" aria-label="放大檢視：餐飲門市對帳"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1536 / 1024"><img src="assets/member-points.png" width="1536" height="1024" loading="lazy" alt="會員查看不同品牌的點數餘額與點數流水"><button class="project-image-trigger" type="button" popovertarget="image-preview-members" aria-label="放大檢視：多品牌會員"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-chip"></use></svg><span class="project-name">IoT 設備監控</span><span class="stack">Go / Gin / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">查看臺中市官方環境觀測資料，並在模擬場域測試設備告警。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/iot-monitoring" aria-label="IoT 設備監控的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-group" id="company-operations" aria-labelledby="company-operations-title">
+        <div class="project-group-heading">
+          <h3 id="company-operations-title">企業內控與場域管理</h3>
+          <p>總部管理請購與簽核，櫃台管理訪客憑證與通行紀錄。</p>
+        </div>
+        <ul class="project-grid">
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-document"></use></svg><span class="project-name">請購簽核</span><span class="stack">C# / .NET / React</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">追蹤請購單從送審、主管核准到財務核准的流程與歷程。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/procurement-approval" aria-label="請購簽核的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 900"><img src="assets/approval-detail.jpg" width="1280" height="900" loading="lazy" alt="請購單明細，顯示送審、主管核准與財務核准的操作歷程"><button class="project-image-trigger" type="button" popovertarget="image-preview-approval" aria-label="放大檢視：請購簽核"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1265 / 1199"><img src="assets/device-monitoring.jpg" width="1265" height="1199" loading="lazy" alt="臺中市環境感測設備列表，右側顯示溫度、濕度、PM2.5 與量測時間"><button class="project-image-trigger" type="button" popovertarget="image-preview-iot" aria-label="放大檢視：IoT 設備監控"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-receipt"></use></svg><span class="project-name">餐飲門市對帳</span><span class="stack">Ruby on Rails / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">成對匯入營業與收款 CSV，比對差額、追查來源並保留異常處理紀錄。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/restaurant-reconciliation" aria-label="餐飲門市對帳的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+
+          <li class="project-card panel">
+            <details>
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-shield"></use></svg><span class="project-name">社區訪客通行管理</span><span class="stack">C# / .NET / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">櫃台可發放限時一次性憑證，確認模擬設備重連後補送的結果，並查詢通行時間與拒絕原因。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/visitor-access" aria-label="社區訪客通行管理的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1265 / 842"><img src="assets/visitor-access-decisions.jpg" width="1265" height="842" loading="lazy" alt="訪客憑證已套用，通行紀錄顯示首次允許與再次出示遭拒絕"><button class="project-image-trigger" type="button" popovertarget="image-preview-visitor" aria-label="放大檢視：社區訪客通行管理"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 1403"><img src="assets/reconciliation-workbench.png" width="1280" height="1403" loading="lazy" alt="餐飲對帳工作台，顯示對帳結果、差額來源與異常查核紀錄"><button class="project-image-trigger" type="button" popovertarget="image-preview-reconciliation" aria-label="放大檢視：餐飲門市對帳"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel" id="enterprise-ai-assistant">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-shield"></use></svg><span class="project-name">企業 AI 助理</span><span class="stack">依角色查詢企業規章 · .NET / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">員工可查出差、資安等共用規章。主管與管理員還可查主管限定的人事規定。後端先確認可讀範圍，再檢索文件交給 Gemini 作答。</p>
-              <p class="project-description">同問「主管人事例會多久舉行一次？」主管可看到「每月一次」及原文引用，員工會收到資料不足的回覆。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/enterprise-ai-assistant" aria-label="企業 AI 助理的 GitHub 原始碼與啟動說明" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-group" id="enterprise-ai" aria-labelledby="enterprise-ai-title">
+        <div class="project-group-heading">
+          <h3 id="enterprise-ai-title">企業 AI 與客服</h3>
+          <p>員工依權限查詢規章，客服從附引用的 AI 回答接手工單。</p>
+        </div>
+        <ul class="project-grid">
+          <li class="project-card panel" id="enterprise-ai-assistant">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-shield"></use></svg><span class="project-name">企業 AI 助理</span><span class="stack">依角色查詢企業規章 · .NET / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">員工可查出差、資安等共用規章。主管與管理員還可查主管限定的人事規定。後端先確認可讀範圍，再檢索文件交給 Gemini 作答。</p>
+                <p class="project-description">同問「主管人事例會多久舉行一次？」主管可看到「每月一次」及原文引用，員工會收到資料不足的回覆。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/enterprise-ai-assistant" aria-label="企業 AI 助理的 GitHub 原始碼與啟動說明" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 720"><img src="assets/enterprise-ai-knowledge-workbench.jpg" width="1280" height="720" loading="lazy" alt="企業知識問答畫面，員工查詢國內出差住宿費，回答附《出差管理辦法》的參考來源"><button class="project-image-trigger" type="button" popovertarget="image-preview-enterprise-ai" aria-label="放大檢視：企業 AI 助理"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1280 / 720"><img src="assets/enterprise-ai-knowledge-workbench.jpg" width="1280" height="720" loading="lazy" alt="企業知識問答畫面，員工查詢國內出差住宿費，回答附《出差管理辦法》的參考來源"><button class="project-image-trigger" type="button" popovertarget="image-preview-enterprise-ai" aria-label="放大檢視：企業 AI 助理"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-chat"></use></svg><span class="project-name">AI 客服工單</span><span class="stack">臺灣維基百科問答與工單 · Python / FastAPI / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <p class="project-description">以臺灣維基百科回答問題並支援追問。使用者可將回答與引用存成工單，由客服接手處理。完整問答需 Gemini API Key。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/ai-support" aria-label="AI 客服工單的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-chat"></use></svg><span class="project-name">AI 客服工單</span><span class="stack">臺灣維基百科問答與工單 · Python / FastAPI / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">以臺灣維基百科回答問題並支援追問。使用者可將回答與引用存成工單，由客服接手處理。完整問答需 Gemini API Key。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/ai-support" aria-label="AI 客服工單的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1905 / 1232"><img src="assets/support-workbench.jpg" width="1905" height="1232" loading="lazy" alt="AI 客服工作台，顯示日月潭問答、引用來源、追問與知識搜尋"><button class="project-image-trigger" type="button" popovertarget="image-preview-support" aria-label="放大檢視：AI 客服工單"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1905 / 1232"><img src="assets/support-workbench.jpg" width="1905" height="1232" loading="lazy" alt="AI 客服工作台，顯示日月潭問答、引用來源、追問與知識搜尋"><button class="project-image-trigger" type="button" popovertarget="image-preview-support" aria-label="放大檢視：AI 客服工單"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-bike"></use></svg><span class="project-name">臺中 YouBike</span><span class="stack">Python / PostgreSQL / Grafana</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <h3 class="project-detail-title">臺中 YouBike 站點供需儀表板</h3>
-              <p class="project-description">固定展示於 2026-11-25 01:21:05 建立，資料擷取時間為 2026-11-24 19:36:02（臺灣時間），包含 1,851 站與 29 區。</p>
-              <p class="project-description">公開內容不隨本機採集更新；完整篩選、尖峰與月報可依專案 README 在本機啟動。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/taichung-youbike" aria-label="臺中 YouBike 站點供需儀表板的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                <a class="project-action" href="https://snapshots.raintank.io/dashboard/snapshot/c99414bd980a67f72ad3f0a159766685" aria-label="開啟臺中 YouBike 固定全市展示快照" target="_blank" rel="noopener noreferrer">開啟展示 <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-group" id="device-data" aria-labelledby="device-data-title">
+        <div class="project-group-heading">
+          <h3 id="device-data-title">設備監控與資料分析</h3>
+          <p>查看設備異常及處理歷程，並從公開資料分析使用趨勢。</p>
+        </div>
+        <ul class="project-grid">
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-chip"></use></svg><span class="project-name">IoT 設備監控</span><span class="stack">Go / Gin / Vue</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">查看臺中市官方環境觀測資料，並在模擬場域測試設備告警。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/iot-monitoring" aria-label="IoT 設備監控的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1265 / 1199"><img src="assets/device-monitoring.jpg" width="1265" height="1199" loading="lazy" alt="臺中市環境感測設備列表，右側顯示溫度、濕度、PM2.5 與量測時間"><button class="project-image-trigger" type="button" popovertarget="image-preview-iot" aria-label="放大檢視：IoT 設備監控"><span>點擊放大</span></button></div></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1440 / 900"><img src="assets/youbike-public-snapshot.jpg" width="1440" height="900" loading="lazy" alt="臺中 YouBike 總覽，顯示 1,851 站、29 區、全市地圖與各區站點數"><button class="project-image-trigger" type="button" popovertarget="image-preview-youbike" aria-label="放大檢視：臺中 YouBike"><span>點擊放大</span></button></div><figcaption>新版固定資料展示；資料擷取時間為 2026-11-24 19:36:02（臺灣時間）。</figcaption></figure>
-            </div>
-          </details>
-        </li>
-        <li class="project-card panel">
-          <details name="project-preview">
-            <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span class="project-name">文章集</span><span class="stack">6 種前端 / 13 種後端</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
-            <div class="project-detail-body">
-              <h3 class="project-detail-title">文章集｜AI-workflow-fullstack</h3>
-              <p class="project-description">同一套會員、文章、留言與後台管理功能，以 6 種前端和 13 種後端實作，共 78 種搭配。</p>
-              <p class="project-description">前端涵蓋 Vue、Nuxt、React、Next.js、Angular、SvelteKit；後端使用 PHP、C#、Python、Go、Node.js 與 Ruby，透過共用 API 契約讀寫 PostgreSQL。完整啟動方式見專案 README。</p>
-              <div class="project-actions">
-                <a class="project-action" href="https://github.com/a9088391/AI-workflow-fullstack" aria-label="文章集的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </details>
+          </li>
+
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-bike"></use></svg><span class="project-name">臺中 YouBike</span><span class="stack">Python / PostgreSQL / Grafana</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <h3 class="project-detail-title">臺中 YouBike 站點供需儀表板</h3>
+                <p class="project-description">固定展示於 2026-11-25 01:21:05 建立，資料擷取時間為 2026-11-24 19:36:02（臺灣時間），包含 1,851 站與 29 區。</p>
+                <p class="project-description">公開內容不隨本機採集更新；完整篩選、尖峰與月報可依專案 README 在本機啟動。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/taichung-youbike" aria-label="臺中 YouBike 站點供需儀表板的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                  <a class="project-action" href="https://snapshots.raintank.io/dashboard/snapshot/c99414bd980a67f72ad3f0a159766685" aria-label="開啟臺中 YouBike 固定全市展示快照" target="_blank" rel="noopener noreferrer">開啟展示 <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1440 / 900"><img src="assets/youbike-public-snapshot.jpg" width="1440" height="900" loading="lazy" alt="臺中 YouBike 總覽，顯示 1,851 站、29 區、全市地圖與各區站點數"><button class="project-image-trigger" type="button" popovertarget="image-preview-youbike" aria-label="放大檢視：臺中 YouBike"><span>點擊放大</span></button></div><figcaption>新版固定資料展示；資料擷取時間為 2026-11-24 19:36:02（臺灣時間）。</figcaption></figure>
               </div>
-              <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1600 / 822"><img src="assets/fullstack-frontend-overview.jpg" width="1600" height="822" loading="lazy" alt="六種前端版本 Vue、Nuxt、React、Next.js、Angular 與 SvelteKit 的文章列表畫面"><button class="project-image-trigger" type="button" popovertarget="image-preview-fullstack" aria-label="放大檢視：文章集"><span>點擊放大</span></button></div></figure>
-            </div>
-          </details>
-        </li>
-      </ul>
+            </details>
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-group" id="engineering-cases" aria-labelledby="engineering-cases-title">
+        <div class="project-group-heading">
+          <h3 id="engineering-cases-title">工程案例</h3>
+          <p>SQL 查詢調校，以及以多種技術棧實作相同的 API 契約。</p>
+        </div>
+        <ul class="project-grid">
+          <li class="project-card panel">
+            <details>
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-database"></use></svg><span class="project-name">機場接送預約日報</span><span class="stack">C# / .NET / SQL Server</span><span class="expand-label">展開說明</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <p class="project-description">依預約接送日期統計有效與取消筆數，以合成資料驗證查詢結果，並提供新舊 SQL 查詢的效能比較工具。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/airport-transfer-report" aria-label="機場接送預約日報的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </details>
+          </li>
+
+          <li class="project-card panel">
+            <details name="project-preview">
+              <summary><svg class="line-icon project-icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span class="project-name">文章集</span><span class="stack">6 種前端 / 13 種後端</span><span class="expand-label">展開預覽</span><span class="toggle-indicator" aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <h3 class="project-detail-title">文章集｜AI-workflow-fullstack</h3>
+                <p class="project-description">同一套會員、文章、留言與後台管理功能，以 6 種前端和 13 種後端實作，共 78 種搭配。</p>
+                <p class="project-description">前端涵蓋 Vue、Nuxt、React、Next.js、Angular、SvelteKit；後端使用 PHP、C#、Python、Go、Node.js 與 Ruby，透過共用 API 契約讀寫 PostgreSQL。完整啟動方式見專案 README。</p>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/a9088391/AI-workflow-fullstack" aria-label="文章集的 GitHub 原始碼" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <figure class="project-visual"><div class="project-image-stage" style="--image-ratio: 1600 / 822"><img src="assets/fullstack-frontend-overview.jpg" width="1600" height="822" loading="lazy" alt="六種前端版本 Vue、Nuxt、React、Next.js、Angular 與 SvelteKit 的文章列表畫面"><button class="project-image-trigger" type="button" popovertarget="image-preview-fullstack" aria-label="放大檢視：文章集"><span>點擊放大</span></button></div></figure>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </section>
+
     </section>
 
     <footer class="wrap footer">
@@ -352,6 +432,10 @@
   <dialog class="project-image-popover" popover="auto" id="image-preview-approval" aria-labelledby="image-preview-approval-title">
     <div class="project-image-popover-heading"><h2 id="image-preview-approval-title">請購簽核</h2><button class="project-image-close" type="button" popovertarget="image-preview-approval" popovertargetaction="hide">關閉</button></div>
     <img src="assets/approval-detail.jpg" width="1280" height="900" loading="lazy" alt="請購單明細，顯示送審、主管核准與財務核准的操作歷程">
+  </dialog>
+  <dialog class="project-image-popover" popover="auto" id="image-preview-visitor" aria-labelledby="image-preview-visitor-title">
+    <div class="project-image-popover-heading"><h2 id="image-preview-visitor-title">社區訪客通行管理</h2><button class="project-image-close" type="button" popovertarget="image-preview-visitor" popovertargetaction="hide">關閉</button></div>
+    <img src="assets/visitor-access-decisions.jpg" width="1265" height="842" loading="lazy" alt="訪客憑證已套用，通行紀錄顯示首次允許與再次出示遭拒絕">
   </dialog>
   <dialog class="project-image-popover" popover="auto" id="image-preview-orders" aria-labelledby="image-preview-orders-title">
     <div class="project-image-popover-heading"><h2 id="image-preview-orders-title">門市訂單</h2><button class="project-image-close" type="button" popovertarget="image-preview-orders" popovertargetaction="hide">關閉</button></div>
